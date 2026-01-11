@@ -1,0 +1,28 @@
+C:\Users\Максим\source\repos\ДЗ №19\ДЗ №19\obj\Debug\net8.0\ДЗ №19.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Максим\source\repos\ДЗ №19\ДЗ №19\obj\Debug\net8.0\ДЗ №19.AssemblyInfoInputs.cache
+C:\Users\Максим\source\repos\ДЗ №19\ДЗ №19\obj\Debug\net8.0\ДЗ №19.AssemblyInfo.cs
+C:\Users\Максим\source\repos\ДЗ №19\ДЗ №19\obj\Debug\net8.0\ДЗ №19.csproj.CoreCompileInputs.cache
+C:\Users\Максим\source\repos\ДЗ №19\ДЗ №19\bin\Debug\net8.0\ДЗ №19.exe
+C:\Users\Максим\source\repos\ДЗ №19\ДЗ №19\bin\Debug\net8.0\ДЗ №19.deps.json
+C:\Users\Максим\source\repos\ДЗ №19\ДЗ №19\bin\Debug\net8.0\ДЗ №19.runtimeconfig.json
+C:\Users\Максим\source\repos\ДЗ №19\ДЗ №19\bin\Debug\net8.0\ДЗ №19.dll
+C:\Users\Максим\source\repos\ДЗ №19\ДЗ №19\bin\Debug\net8.0\ДЗ №19.pdb
+C:\Users\Максим\source\repos\ДЗ №19\ДЗ №19\obj\Debug\net8.0\ДЗ №19.dll
+C:\Users\Максим\source\repos\ДЗ №19\ДЗ №19\obj\Debug\net8.0\refint\ДЗ №19.dll
+C:\Users\Максим\source\repos\ДЗ №19\ДЗ №19\obj\Debug\net8.0\ДЗ №19.pdb
+C:\Users\Максим\source\repos\ДЗ №19\ДЗ №19\obj\Debug\net8.0\ДЗ №19.genruntimeconfig.cache
+C:\Users\Максим\source\repos\ДЗ №19\ДЗ №19\obj\Debug\net8.0\ref\ДЗ №19.dll
+E:\vs_project\DzNumber19(delegate)\ДЗ №19\obj\Debug\net8.0\ДЗ №19.GeneratedMSBuildEditorConfig.editorconfig
+E:\vs_project\DzNumber19(delegate)\ДЗ №19\obj\Debug\net8.0\ДЗ №19.AssemblyInfoInputs.cache
+E:\vs_project\DzNumber19(delegate)\ДЗ №19\obj\Debug\net8.0\ДЗ №19.AssemblyInfo.cs
+E:\vs_project\DzNumber19(delegate)\ДЗ №19\obj\Debug\net8.0\ДЗ №19.csproj.CoreCompileInputs.cache
+E:\vs_project\DzNumber19(delegate)\ДЗ №19\obj\Debug\net8.0\ДЗ №19.dll
+E:\vs_project\DzNumber19(delegate)\ДЗ №19\obj\Debug\net8.0\refint\ДЗ №19.dll
+E:\vs_project\DzNumber19(delegate)\ДЗ №19\obj\Debug\net8.0\ДЗ №19.pdb
+E:\vs_project\DzNumber19(delegate)\ДЗ №19\bin\Debug\net8.0\ДЗ №19.exe
+E:\vs_project\DzNumber19(delegate)\ДЗ №19\bin\Debug\net8.0\ДЗ №19.deps.json
+E:\vs_project\DzNumber19(delegate)\ДЗ №19\bin\Debug\net8.0\ДЗ №19.runtimeconfig.json
+E:\vs_project\DzNumber19(delegate)\ДЗ №19\bin\Debug\net8.0\ДЗ №19.dll
+E:\vs_project\DzNumber19(delegate)\ДЗ №19\bin\Debug\net8.0\ДЗ №19.pdb
+E:\vs_project\DzNumber19(delegate)\ДЗ №19\obj\Debug\net8.0\ДЗ №19.genruntimeconfig.cache
+E:\vs_project\DzNumber19(delegate)\ДЗ №19\obj\Debug\net8.0\ref\ДЗ №19.dll
